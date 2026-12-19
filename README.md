@@ -5,14 +5,14 @@ A collection of LeetCode problems I have solved.
 ## Structure
 ```
 Leet/
-├── easy/
-│   ├── checkPrefixOfArray/
+├── Easy/
+│   ├── 1961.checkPrefixOfArray/
 │   │   ├── checkPrefixOfArray.cpp
 │   │   └── checkPrefixOfArray.py
 │   └── ...
-├── medium/
+├── Medium/
 │   └── ...
-└── hard/
+└── Hard/
     └── ...
 ```
 
