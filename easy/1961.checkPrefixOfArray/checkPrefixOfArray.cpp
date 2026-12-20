@@ -1,5 +1,4 @@
-#include <string>
-#include <vector>
+#include<bitsc>.h>
 
 class Solution {
 public:
