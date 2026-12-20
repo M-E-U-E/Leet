@@ -3,6 +3,7 @@
 A collection of LeetCode problems I have solved.
 
 ## Structure
+
 ```
 Leet/
 ├── Easy/
@@ -12,15 +13,15 @@ Leet/
 │   └── ...
 ├── Medium/
 │   ├── 2104.sumSubarrayRanges/
-│   │   ├── sumSubarrayRanges_brute.cpp    ← O(n²) brute force
-│   │   ├── sumSubarrayRanges_brute.py     ← O(n²) brute force (Python)
-│   │   ├── sumSubarrayRanges.cpp           ← O(n) optimized
-│   │   └── sumSubarrayRanges.py             ← O(n) optimized (Python)
+│   │   ├── sumSubarrayRanges_brute.cpp
+│   │   ├── sumSubarrayRanges_brute.py
+│   │   ├── sumSubarrayRanges.cpp
+│   │   └── sumSubarrayRanges.py
 │   ├── 907.sumSubarrayMinimums/
-│   │   ├── sumSubarrayMinimums_brute.cpp   ← O(n²) brute force
-│   │   ├── sumSubarrayMinimums_brute.py    ← O(n²) brute force (Python)
-│   │   ├── sumSubarrayMinimums.cpp          ← O(n) monotonic stack
-│   │   └── sumSubarrayMinimums.py            ← O(n) monotonic stack (Python)
+│   │   ├── sumSubarrayMinimums_brute.cpp
+│   │   ├── sumSubarrayMinimums_brute.py
+│   │   ├── sumSubarrayMinimums.cpp
+│   │   └── sumSubarrayMinimums.py
 │   └── ...
 └── Hard/
     └── ...
