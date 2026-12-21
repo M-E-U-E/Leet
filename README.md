@@ -23,8 +23,12 @@ Leet/
 │   │   ├── sumSubarrayMinimums.cpp
 │   │   └── sumSubarrayMinimums.py
 │   └── ...
-└── Hard/
-    └── ...
+├── Hard/
+│   └── 2060.checkIfAnOriginalStringExistsGivenTwoEncodedStrings/
+│       ├── possiblyEquals.cpp
+│       ├── possiblyEquals.py
+│       └── README.md
+└── ...
 ```
 
 > "The only way to learn a new programming language is by writing programs in it." - Dennis Ritchie
