@@ -10,6 +10,10 @@ Leet/
 │   ├── 1961.checkPrefixOfArray/
 │   │   ├── checkPrefixOfArray.cpp
 │   │   └── checkPrefixOfArray.py
+│   ├── 3545.minimumDeletionsForAtMostKDistinctCharacters/
+│   │   ├── minimumDeletionsForAtMostKDistinctCharacters.cpp
+│   │   ├── minimumDeletionsForAtMostKDistinctCharacters.py
+│   │   └── README.md
 │   └── ...
 ├── Medium/
 │   ├── 2104.sumSubarrayRanges/
