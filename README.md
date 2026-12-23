@@ -28,10 +28,15 @@ Leet/
 │   │   └── sumSubarrayMinimums.py
 │   └── ...
 ├── Hard/
-│   └── 2060.checkIfAnOriginalStringExistsGivenTwoEncodedStrings/
-│       ├── possiblyEquals.cpp
-│       ├── possiblyEquals.py
-│       └── README.md
+│   ├── 2060.checkIfAnOriginalStringExistsGivenTwoEncodedStrings/
+│   │   ├── possiblyEquals.cpp
+│   │   ├── possiblyEquals.py
+│   │   └── README.md
+│   ├── 2262.totalAppealOfAString/
+│   │   ├── totalAppealOfAString.cpp
+│   │   ├── totalAppealOfAString.py
+│   │   └── README.md
+│   └── ...
 └── ...
 ```
 
