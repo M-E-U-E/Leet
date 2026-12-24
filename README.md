@@ -10,6 +10,10 @@ Leet/
 │   ├── 1961.checkPrefixOfArray/
 │   │   ├── checkPrefixOfArray.cpp
 │   │   └── checkPrefixOfArray.py
+│   ├── 319.bulbSwitcher/
+│   │   ├── bulbSwitcher.cpp
+│   │   ├── bulbSwitcher.py
+│   │   └── README.md
 │   ├── 3545.minimumDeletionsForAtMostKDistinctCharacters/
 │   │   ├── minimumDeletionsForAtMostKDistinctCharacters.cpp
 │   │   ├── minimumDeletionsForAtMostKDistinctCharacters.py
