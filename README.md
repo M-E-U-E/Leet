@@ -25,6 +25,10 @@ Leet/
 │   │   ├── sumSubarrayRanges_brute.py
 │   │   ├── sumSubarrayRanges.cpp
 │   │   └── sumSubarrayRanges.py
+│   ├── 672.bulbSwitcherII/
+│   │   ├── bulbSwitcherII.cpp
+│   │   ├── bulbSwitcherII.py
+│   │   └── README.md
 │   ├── 907.sumSubarrayMinimums/
 │   │   ├── sumSubarrayMinimums_brute.cpp
 │   │   ├── sumSubarrayMinimums_brute.py
