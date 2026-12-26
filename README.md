@@ -18,6 +18,10 @@ Leet/
 │   │   ├── minimumDeletionsForAtMostKDistinctCharacters.cpp
 │   │   ├── minimumDeletionsForAtMostKDistinctCharacters.py
 │   │   └── README.md
+│   ├── 3842.toggleLightBulbs/
+│   │   ├── toggleLightBulbs.cpp
+│   │   ├── toggleLightBulbs.py
+│   │   └── README.md
 │   └── ...
 ├── Medium/
 │   ├── 2104.sumSubarrayRanges/
