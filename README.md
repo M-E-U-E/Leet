@@ -23,7 +23,11 @@ Leet/
 │   │   ├── toggleLightBulbs.py
 │   │   └── README.md
 │   └── ...
-├── Medium/
+│   ├── 3894.trafficSignalColor/
+│   │   ├── trafficSignalColor.cpp
+│   │   ├── trafficSignalColor.py
+│   │   └── README.md
+│   └── Medium/
 │   ├── 2104.sumSubarrayRanges/
 │   │   ├── sumSubarrayRanges_brute.cpp
 │   │   ├── sumSubarrayRanges_brute.py
