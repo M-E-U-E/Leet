@@ -23,16 +23,20 @@ Leet/
 │   │   ├── toggleLightBulbs.py
 │   │   └── README.md
 │   └── ...
-│   ├── 3894.trafficSignalColor/
-│   │   ├── trafficSignalColor.cpp
-│   │   ├── trafficSignalColor.py
-│   │   └── README.md
-│   └── Medium/
+├── Medium/
 │   ├── 2104.sumSubarrayRanges/
 │   │   ├── sumSubarrayRanges_brute.cpp
 │   │   ├── sumSubarrayRanges_brute.py
 │   │   ├── sumSubarrayRanges.cpp
 │   │   └── sumSubarrayRanges.py
+│   ├── 3894.trafficSignalColor/
+│   │   ├── trafficSignalColor.cpp
+│   │   ├── trafficSignalColor.py
+│   │   └── README.md
+│   ├── 3964.minimumLightsToIlluminateARoad/
+│   │   ├── minimumLights.cpp
+│   │   └── minimumLights.py
+│   │   └── README.md
 │   ├── 672.bulbSwitcherII/
 │   │   ├── bulbSwitcherII.cpp
 │   │   ├── bulbSwitcherII.py
