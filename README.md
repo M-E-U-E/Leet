@@ -56,6 +56,10 @@ Leet/
 │   │   ├── totalAppealOfAString.cpp
 │   │   ├── totalAppealOfAString.py
 │   │   └── README.md
+│   ├── 3530.maximum-profit-from-valid-topological-order-in-dag/
+│   │   ├── maximumProfit.cpp
+│   │   └── maximumProfit.py
+│   │   └── README.md
 │   └── ...
 └── ...
 ```

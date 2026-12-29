@@ -1,8 +1,8 @@
-#include<bits/stdc++.h>
-using namespace std;
-
+#include <algorithm>
+#include <vector>
 #define ll long long
 #define endl "\n"
+using namespace std;
 
 class Solution {
     public:
