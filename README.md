@@ -26,6 +26,10 @@ Leet/
 │   │   ├── kthDistinct.cpp
 │   │   ├── kthDistinct.py
 │   │   └── README.md
+│   ├── 1791.findCenterOfStarGraph/
+│   │   ├── findCenter.cpp
+│   │   ├── findCenter.py
+│   │   └── README.md
 │   └── ...
 ├── Medium/
 │   ├── 2104.sumSubarrayRanges/
