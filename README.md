@@ -30,6 +30,10 @@ Leet/
 │   │   ├── findCenter.cpp
 │   │   ├── findCenter.py
 │   │   └── README.md
+│   ├── 278.firstBadVersion/
+│   │   ├── firstBadVersion.cpp
+│   │   ├── firstBadVersion.py
+│   │   └── README.md
 │   └── ...
 ├── Medium/
 │   ├── 2104.sumSubarrayRanges/
