@@ -1,8 +1,9 @@
-#include<bits/stdc++.h>
-using namespace std;
+#include <cstdint>
+#include <cstdlib>
 
-#define ll long long
-#define endl "\n"
+bool isBadVersion(int version);
+
+using namespace std;
 
 class Solution {
 public:
